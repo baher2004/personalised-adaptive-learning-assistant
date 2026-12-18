@@ -1,0 +1,32 @@
+{
+ "agent_steps": 16,
+ "steps_with_a_real_choice": 12,
+ "llm_valid_choices": 12,
+ "llm_valid_choice_rate": 1.0,
+ "rule_fallbacks": 0,
+ "action_counts": {
+  "ASK_QUESTION": 10,
+  "REEXPLAIN_FOCUSED": 2,
+  "ASK_HARDER": 2,
+  "NEXT_TOPIC": 2
+ },
+ "mean_seconds_per_turn": 22.9,
+ "answer_sequences": {
+  "struggling": [
+   "W",
+   "R",
+   "R",
+   "R",
+   "W",
+   "W"
+  ],
+  "strong": [
+   "R",
+   "R",
+   "R",
+   "R",
+   "R",
+   "R"
+  ]
+ }
+}

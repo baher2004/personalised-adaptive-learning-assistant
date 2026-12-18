@@ -1,0 +1,121 @@
+learner,step,topic,difficulty,reexplain,correct,mastery_after
+always_correct,1,Introduction to NLP,easy,False,True,1.0
+always_correct,2,Introduction to NLP,hard,False,True,1.0
+always_correct,3,Introduction to NLP,hard,False,True,1.0
+always_correct,4,NLP pipeline,easy,False,True,1.0
+always_correct,5,NLP pipeline,hard,False,True,1.0
+always_correct,6,NLP pipeline,hard,False,True,1.0
+always_correct,7,Text representation,easy,False,True,1.0
+always_correct,8,Text representation,hard,False,True,1.0
+always_correct,9,Text representation,hard,False,True,1.0
+always_correct,10,Text classification,easy,False,True,1.0
+always_correct,11,Text classification,hard,False,True,1.0
+always_correct,12,Text classification,hard,False,True,1.0
+always_correct,13,Text classification,hard,False,True,1.0
+always_correct,14,Text classification,hard,False,True,1.0
+always_correct,15,Text classification,hard,False,True,1.0
+always_correct,16,Text classification,hard,False,True,1.0
+always_correct,17,Text classification,hard,False,True,1.0
+always_correct,18,Text classification,hard,False,True,1.0
+always_correct,19,Text classification,hard,False,True,1.0
+always_correct,20,Text classification,hard,False,True,1.0
+always_correct,21,Text classification,hard,False,True,1.0
+always_correct,22,Text classification,hard,False,True,1.0
+always_correct,23,Text classification,hard,False,True,1.0
+always_correct,24,Text classification,hard,False,True,1.0
+always_correct,25,Text classification,hard,False,True,1.0
+always_correct,26,Text classification,hard,False,True,1.0
+always_correct,27,Text classification,hard,False,True,1.0
+always_correct,28,Text classification,hard,False,True,1.0
+always_correct,29,Text classification,hard,False,True,1.0
+always_correct,30,Text classification,hard,False,True,1.0
+always_wrong,1,Introduction to NLP,easy,False,False,0.0
+always_wrong,2,Introduction to NLP,easy,True,False,0.0
+always_wrong,3,Introduction to NLP,easy,True,False,0.0
+always_wrong,4,Introduction to NLP,easy,True,False,0.0
+always_wrong,5,Introduction to NLP,easy,True,False,0.0
+always_wrong,6,Introduction to NLP,easy,True,False,0.0
+always_wrong,7,Introduction to NLP,easy,True,False,0.0
+always_wrong,8,Introduction to NLP,easy,True,False,0.0
+always_wrong,9,Introduction to NLP,easy,True,False,0.0
+always_wrong,10,Introduction to NLP,easy,True,False,0.0
+always_wrong,11,Introduction to NLP,easy,True,False,0.0
+always_wrong,12,Introduction to NLP,easy,True,False,0.0
+always_wrong,13,Introduction to NLP,easy,True,False,0.0
+always_wrong,14,Introduction to NLP,easy,True,False,0.0
+always_wrong,15,Introduction to NLP,easy,True,False,0.0
+always_wrong,16,Introduction to NLP,easy,True,False,0.0
+always_wrong,17,Introduction to NLP,easy,True,False,0.0
+always_wrong,18,Introduction to NLP,easy,True,False,0.0
+always_wrong,19,Introduction to NLP,easy,True,False,0.0
+always_wrong,20,Introduction to NLP,easy,True,False,0.0
+always_wrong,21,Introduction to NLP,easy,True,False,0.0
+always_wrong,22,Introduction to NLP,easy,True,False,0.0
+always_wrong,23,Introduction to NLP,easy,True,False,0.0
+always_wrong,24,Introduction to NLP,easy,True,False,0.0
+always_wrong,25,Introduction to NLP,easy,True,False,0.0
+always_wrong,26,Introduction to NLP,easy,True,False,0.0
+always_wrong,27,Introduction to NLP,easy,True,False,0.0
+always_wrong,28,Introduction to NLP,easy,True,False,0.0
+always_wrong,29,Introduction to NLP,easy,True,False,0.0
+always_wrong,30,Introduction to NLP,easy,True,False,0.0
+seventy_percent,1,Introduction to NLP,easy,False,True,1.0
+seventy_percent,2,Introduction to NLP,hard,False,True,1.0
+seventy_percent,3,Introduction to NLP,hard,False,True,1.0
+seventy_percent,4,NLP pipeline,easy,False,True,1.0
+seventy_percent,5,NLP pipeline,hard,False,False,0.5
+seventy_percent,6,NLP pipeline,medium,False,True,0.67
+seventy_percent,7,NLP pipeline,medium,False,False,0.5
+seventy_percent,8,NLP pipeline,medium,False,True,0.6
+seventy_percent,9,NLP pipeline,medium,False,True,0.6
+seventy_percent,10,NLP pipeline,medium,False,True,0.8
+seventy_percent,11,Text representation,easy,False,True,1.0
+seventy_percent,12,Text representation,hard,False,True,1.0
+seventy_percent,13,Text representation,hard,False,True,1.0
+seventy_percent,14,Text classification,easy,False,True,1.0
+seventy_percent,15,Text classification,hard,False,True,1.0
+seventy_percent,16,Text classification,hard,False,True,1.0
+seventy_percent,17,Text classification,hard,False,True,1.0
+seventy_percent,18,Text classification,hard,False,True,1.0
+seventy_percent,19,Text classification,hard,False,False,0.8
+seventy_percent,20,Text classification,hard,False,True,0.8
+seventy_percent,21,Text classification,hard,False,False,0.6
+seventy_percent,22,Text classification,medium,False,True,0.6
+seventy_percent,23,Text classification,medium,False,True,0.6
+seventy_percent,24,Text classification,medium,False,True,0.8
+seventy_percent,25,Text classification,hard,False,False,0.6
+seventy_percent,26,Text classification,medium,False,True,0.8
+seventy_percent,27,Text classification,hard,False,True,0.8
+seventy_percent,28,Text classification,hard,False,True,0.8
+seventy_percent,29,Text classification,hard,False,False,0.6
+seventy_percent,30,Text classification,medium,False,True,0.8
+improving,1,Introduction to NLP,easy,False,False,0.0
+improving,2,Introduction to NLP,easy,True,True,0.5
+improving,3,Introduction to NLP,medium,False,False,0.33
+improving,4,Introduction to NLP,easy,True,True,0.5
+improving,5,Introduction to NLP,medium,False,False,0.4
+improving,6,Introduction to NLP,medium,False,False,0.4
+improving,7,Introduction to NLP,medium,False,False,0.2
+improving,8,Introduction to NLP,easy,True,True,0.4
+improving,9,Introduction to NLP,medium,False,False,0.2
+improving,10,Introduction to NLP,easy,True,True,0.4
+improving,11,Introduction to NLP,medium,False,True,0.6
+improving,12,Introduction to NLP,medium,False,True,0.8
+improving,13,NLP pipeline,easy,False,True,1.0
+improving,14,NLP pipeline,hard,False,True,1.0
+improving,15,NLP pipeline,hard,False,False,0.67
+improving,16,NLP pipeline,medium,False,True,0.75
+improving,17,Text representation,easy,False,True,1.0
+improving,18,Text representation,hard,False,True,1.0
+improving,19,Text representation,hard,False,False,0.67
+improving,20,Text representation,medium,False,True,0.75
+improving,21,Text classification,easy,False,False,0.0
+improving,22,Text classification,easy,True,True,0.5
+improving,23,Text classification,medium,False,True,0.67
+improving,24,Text classification,medium,False,True,0.75
+improving,25,Text classification,hard,False,False,0.6
+improving,26,Text classification,medium,False,True,0.8
+improving,27,Text classification,hard,False,True,0.8
+improving,28,Text classification,hard,False,True,0.8
+improving,29,Text classification,hard,False,True,0.8
+improving,30,Text classification,hard,False,True,1.0

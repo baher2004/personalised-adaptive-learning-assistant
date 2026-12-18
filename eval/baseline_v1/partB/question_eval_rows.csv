@@ -1,0 +1,25 @@
+model,topic,difficulty,accepted,attempts,grounding,blind_answer_matches,judged_difficulty,difficulty_match,seconds,rejected_for
+Qwen/Qwen2.5-1.5B-Instruct,Introduction to NLP,easy,True,2,1.0,True,easy,True,8.8,{'format': 1}
+Qwen/Qwen2.5-1.5B-Instruct,Introduction to NLP,easy,True,2,1.0,True,easy,True,10.2,{'format': 1}
+Qwen/Qwen2.5-1.5B-Instruct,Introduction to NLP,medium,True,3,0.62,True,easy,False,16.2,"{'format': 1, 'correctness': 1}"
+Qwen/Qwen2.5-1.5B-Instruct,Introduction to NLP,medium,False,3,,,,,15.8,{'format': 3}
+Qwen/Qwen2.5-1.5B-Instruct,Introduction to NLP,hard,True,2,0.5,True,easy,False,12.6,{'correctness': 1}
+Qwen/Qwen2.5-1.5B-Instruct,Introduction to NLP,hard,True,2,1.0,True,easy,False,10.3,{'format': 1}
+Qwen/Qwen2.5-1.5B-Instruct,NLP pipeline,easy,True,1,1.0,True,easy,True,6.2,{}
+Qwen/Qwen2.5-1.5B-Instruct,NLP pipeline,easy,True,1,0.5,True,easy,True,6.2,{}
+Qwen/Qwen2.5-1.5B-Instruct,NLP pipeline,medium,False,3,,,,,18.1,{'correctness': 3}
+Qwen/Qwen2.5-1.5B-Instruct,NLP pipeline,medium,True,1,1.0,True,easy,False,5.6,{}
+Qwen/Qwen2.5-1.5B-Instruct,NLP pipeline,hard,True,2,0.67,True,easy,False,13.4,{'grounding': 1}
+Qwen/Qwen2.5-1.5B-Instruct,NLP pipeline,hard,True,1,1.0,True,easy,False,6.4,{}
+Qwen/Qwen2.5-1.5B-Instruct,Text representation,easy,True,2,0.83,True,easy,True,13.5,{'format': 1}
+Qwen/Qwen2.5-1.5B-Instruct,Text representation,easy,True,1,0.83,True,easy,True,8.1,{}
+Qwen/Qwen2.5-1.5B-Instruct,Text representation,medium,True,1,1.0,True,easy,False,5.9,{}
+Qwen/Qwen2.5-1.5B-Instruct,Text representation,medium,True,2,1.0,True,easy,False,13.4,{'format': 1}
+Qwen/Qwen2.5-1.5B-Instruct,Text representation,hard,True,2,0.75,True,easy,False,15.1,{'model did not return valid JSON': 1}
+Qwen/Qwen2.5-1.5B-Instruct,Text representation,hard,False,3,,,,,20.8,"{'format': 1, 'correctness': 2}"
+Qwen/Qwen2.5-1.5B-Instruct,Text classification,easy,True,2,1.0,True,medium,False,12.4,{'grounding': 1}
+Qwen/Qwen2.5-1.5B-Instruct,Text classification,easy,True,2,0.86,True,easy,True,11.9,{'correctness': 1}
+Qwen/Qwen2.5-1.5B-Instruct,Text classification,medium,True,1,1.0,True,easy,False,5.6,{}
+Qwen/Qwen2.5-1.5B-Instruct,Text classification,medium,True,2,1.0,True,easy,False,12.4,{'correctness': 1}
+Qwen/Qwen2.5-1.5B-Instruct,Text classification,hard,False,3,,,,,23.3,"{'format': 2, 'correctness': 1}"
+Qwen/Qwen2.5-1.5B-Instruct,Text classification,hard,True,1,1.0,True,easy,False,5.6,{}

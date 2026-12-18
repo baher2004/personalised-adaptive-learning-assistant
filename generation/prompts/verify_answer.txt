@@ -1,0 +1,11 @@
+Answer the multiple-choice question using ONLY the lecture context.
+If the context does not contain the answer, set "answerable" to false.
+
+Lecture context:
+{context}
+
+Question: {question}
+Options:
+{options}
+
+Return JSON only: {{"answer_index": <0-3>, "answerable": true or false}}

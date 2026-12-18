@@ -1,0 +1,26 @@
+{
+ "summary": {
+  "questions_requested": 24,
+  "accepted": 20,
+  "acceptance_rate": 0.833,
+  "accepted_first_try_rate": 0.333,
+  "model_calls_for_questions": 45,
+  "json_format_valid_rate": 0.733,
+  "rejected_grounding": 2,
+  "rejected_correctness": 10,
+  "rejected_format": 12,
+  "mean_grounding_accepted": 0.878,
+  "difficulty_agreement": 0.35,
+  "mean_seconds_per_question": 11.6
+ },
+ "config": {
+  "GEN_MODEL": "Qwen/Qwen2.5-1.5B-Instruct",
+  "COMPARE_MODEL": "Qwen/Qwen2.5-3B-Instruct",
+  "TEMPERATURE": 0.3,
+  "SEED": 42,
+  "CONTEXT_K": 5,
+  "MIN_CHUNK_WORDS": 10,
+  "MAX_RETRIES": 2,
+  "MIN_GROUNDING": 0.5
+ }
+}

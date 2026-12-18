@@ -1,0 +1,2 @@
+EASY = recall. Ask the student to recall a definition, a name or a fact from the context, or to identify a concept.
+Question forms: "What is ...?", "Which of these is ...?", "What does ... do?"

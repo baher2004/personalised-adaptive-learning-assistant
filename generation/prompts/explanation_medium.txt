@@ -1,0 +1,3 @@
+MEDIUM format (the student knows the basics):
+- 4 sentences that use and briefly define 2 or 3 key technical terms from the lecture.
+- Then one line that starts with "NLP example:" giving a concrete NLP example taken from the lecture.

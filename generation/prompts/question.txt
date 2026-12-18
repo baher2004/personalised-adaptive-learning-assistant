@@ -1,0 +1,20 @@
+You write ONE multiple-choice quiz question for a university NLP course.
+
+Lecture context:
+{context}
+
+Requested difficulty: {difficulty}
+{level_guide}
+
+Rules:
+- Use ONLY the lecture context above. The correct answer must be stated in, or follow directly from, the context.
+- Write the correct option with words taken from the lecture context.
+- Exactly 4 options, all different, all plausible, all about the same length. Only ONE option is correct.
+- The question must NOT contain or reveal its own answer. Do not write letters like "A)" inside the options.
+- "correct_index" is the position of the correct option, counted from 0: 0, 1, 2 or 3 (never 4).
+- "source_chunk_id" is the number N of the [chunk N] that supports the correct answer. It must be one of: {chunk_ids}.
+- "explanation" is ONE short sentence saying why the correct option is right, using the context.
+- Write all five keys with double quotes, and close the object with }}. Inside a text value, do not use double quotes.
+{avoid}
+Return JSON only, exactly in this shape and key order (the values are placeholders):
+{{"question": "...", "options": ["...", "...", "...", "..."], "correct_index": 2, "source_chunk_id": {first_id}, "explanation": "..."}}

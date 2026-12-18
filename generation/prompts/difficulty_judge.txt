@@ -1,0 +1,14 @@
+Classify the difficulty of this multiple-choice question from an NLP course. Use these definitions:
+- easy: the student only has to RECALL a definition, a name or a fact.
+  Example: "What does tokenization do?"
+- medium: the student has to APPLY a concept to a given concrete example (a sentence, words or a small task).
+  Example: "After removing stop words, what remains of 'The cat sat on the mat'?"
+- hard: the student has to COMPARE methods, ANALYSE a scenario or REASON about a trade-off or limitation.
+  Example: "Why can stemming hurt search more than lemmatization for 'university' and 'universe'?"
+Decide by the thinking the question needs, not by how long it is or how technical its words are.
+
+Question: {question}
+Options:
+{options}
+
+Return JSON only: {{"difficulty": "easy" or "medium" or "hard", "reason": "<one short sentence>"}}

@@ -1,0 +1,25 @@
+model,topic,difficulty,accepted,attempts,grounding,blind_answer_matches,judged_difficulty,structure_level,difficulty_confirmed,seconds,rejected_for,messages
+Qwen/Qwen2.5-1.5B-Instruct,Introduction to NLP,easy,True,5,1.0,True,easy,easy,True,19.6,{'correctness': 4},
+Qwen/Qwen2.5-1.5B-Instruct,Introduction to NLP,easy,True,4,1.0,True,easy,easy,True,17.0,{'correctness': 3},
+Qwen/Qwen2.5-1.5B-Instruct,Introduction to NLP,medium,True,2,0.67,True,easy,medium,True,11.1,{'correctness': 1},
+Qwen/Qwen2.5-1.5B-Instruct,Introduction to NLP,medium,True,1,0.75,True,easy,medium,True,5.3,{},
+Qwen/Qwen2.5-1.5B-Instruct,Introduction to NLP,hard,True,5,1.0,True,easy,easy,False,22.4,"{'json': 1, 'grounding': 2, 'difficulty': 2}",
+Qwen/Qwen2.5-1.5B-Instruct,Introduction to NLP,hard,False,5,,,,,,18.6,"{'correctness': 4, 'format': 1}","no valid question: format: options: Value error, need exactly 4 non-empty options | correctness: blind answer 2 != key 3 (answerable=True) | correctness: blind answer 2 != key 3 (answerable=True) | correctness: blind answer 2 != key 3 (answerable=True) | correctness: blind answer 2 != key 3 (answerable=True)"
+Qwen/Qwen2.5-1.5B-Instruct,NLP pipeline,easy,True,2,1.0,True,easy,easy,True,7.7,{'format': 1},
+Qwen/Qwen2.5-1.5B-Instruct,NLP pipeline,easy,True,2,1.0,True,easy,easy,True,9.2,{'grounding': 1},
+Qwen/Qwen2.5-1.5B-Instruct,NLP pipeline,medium,True,2,1.0,True,easy,medium,True,9.8,{'correctness': 1},
+Qwen/Qwen2.5-1.5B-Instruct,NLP pipeline,medium,True,2,1.0,True,easy,medium,True,11.8,{'difficulty': 1},
+Qwen/Qwen2.5-1.5B-Instruct,NLP pipeline,hard,True,3,1.0,True,easy,hard,True,15.0,"{'correctness': 1, 'grounding': 1}",
+Qwen/Qwen2.5-1.5B-Instruct,NLP pipeline,hard,False,5,,,,,,20.2,"{'correctness': 2, 'format': 3}","no valid question: format: options: Value error, need exactly 4 non-empty options | format: options: Value error, need exactly 4 non-empty options | format: options: Value error, need exactly 4 non-empty options | correctness: blind answer 3 != key 0 (answerable=True) | correctness: blind answer 2 != key 0 (answerable=True)"
+Qwen/Qwen2.5-1.5B-Instruct,Text representation,easy,False,5,,,,,,27.8,{'correctness': 5},no valid question: correctness: blind answer 2 != key 1 (answerable=True) | correctness: blind answer 2 != key 0 (answerable=True) | correctness: blind answer 3 != key 0 (answerable=True) | correctness: blind answer 0 != key 2 (answerable=False) | correctness: blind answer 0 != key 2 (answerable=False)
+Qwen/Qwen2.5-1.5B-Instruct,Text representation,easy,True,5,0.83,True,easy,medium,False,26.4,"{'correctness': 1, 'json': 1, 'grounding': 2, 'difficulty': 1}",
+Qwen/Qwen2.5-1.5B-Instruct,Text representation,medium,False,5,,,,,,26.8,"{'correctness': 1, 'json': 2, 'grounding': 1, 'format': 1}","no valid question: grounding: only 29% of the answer's words are in the sources | model did not return valid JSON: {""question"": ""In image classification, an auto-encoder is often used to extract feature | format: options: Value error, need exactly 4 non-empty options | correctness: blind answer 1 != key 2 (answerable=True) | model did not return valid JSON: {""question"": ""In a sentiment analysis ta"
+Qwen/Qwen2.5-1.5B-Instruct,Text representation,medium,True,4,1.0,True,easy,medium,True,20.1,{'difficulty': 3},
+Qwen/Qwen2.5-1.5B-Instruct,Text representation,hard,False,5,,,,,,20.1,{'correctness': 5},no valid question: correctness: blind answer 2 != key 3 (answerable=True) | correctness: blind answer 2 != key 3 (answerable=True) | correctness: blind answer 2 != key 3 (answerable=True) | correctness: blind answer 2 != key 1 (answerable=True) | correctness: blind answer 2 != key 3 (answerable=True)
+Qwen/Qwen2.5-1.5B-Instruct,Text representation,hard,True,4,1.0,True,easy,hard,True,21.0,"{'correctness': 1, 'grounding': 2}",
+Qwen/Qwen2.5-1.5B-Instruct,Text classification,easy,True,1,0.6,True,easy,easy,True,6.3,{},
+Qwen/Qwen2.5-1.5B-Instruct,Text classification,easy,True,1,1.0,True,easy,easy,True,5.0,{},
+Qwen/Qwen2.5-1.5B-Instruct,Text classification,medium,False,5,,,,,,20.6,{'correctness': 5},no valid question: correctness: blind answer 2 != key 3 (answerable=True) | correctness: blind answer 2 != key 3 (answerable=True) | correctness: blind answer 2 != key 3 (answerable=True) | correctness: blind answer 2 != key 3 (answerable=True) | correctness: blind answer 2 != key 3 (answerable=True)
+Qwen/Qwen2.5-1.5B-Instruct,Text classification,medium,True,5,1.0,True,easy,easy,False,27.1,"{'correctness': 3, 'grounding': 1, 'difficulty': 1}",
+Qwen/Qwen2.5-1.5B-Instruct,Text classification,hard,True,4,0.88,True,easy,hard,True,21.8,"{'correctness': 1, 'format': 2}",
+Qwen/Qwen2.5-1.5B-Instruct,Text classification,hard,True,1,0.67,True,easy,hard,True,5.1,{},

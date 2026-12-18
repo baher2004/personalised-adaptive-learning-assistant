@@ -1,0 +1,5 @@
+HARD format (the student is doing well):
+- 4 precise, technical sentences on how the idea works, using the lecture's terms.
+- Then one line that starts with "Comparison:" comparing it with another method or idea from the lecture.
+- Then one line that starts with "Limitation:" giving one limitation or trade-off from the lecture.
+  If the lecture does not give one, write "Limitation: the course material does not cover this."

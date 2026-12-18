@@ -1,0 +1,105 @@
+{
+ "mode": "evaluation (same inputs as baseline)",
+ "questions": {
+  "questions_requested": 24,
+  "accepted": 18,
+  "acceptance_rate": 0.75,
+  "accepted_first_try_rate": 0.167,
+  "model_calls_for_questions": 83,
+  "json_parse_valid_rate": 0.952,
+  "json_and_format_valid_rate": 0.855,
+  "rejected_json": 4,
+  "json_replies_plain_repaired_failed": {
+   "plain": 147,
+   "repaired": 11,
+   "failed": 4
+  },
+  "rejected_format": 8,
+  "rejected_grounding": 10,
+  "rejected_correctness": 38,
+  "rejected_difficulty": 8,
+  "mean_grounding_accepted": 0.911,
+  "candidate_difficulty_agreement": 0.652,
+  "candidate_difficulty_agreement_by_level": {
+   "easy": "6/7",
+   "medium": "5/10",
+   "hard": "4/6"
+  },
+  "wording_levels_of_candidates": {
+   "easy": 13,
+   "medium": 6,
+   "hard": 4
+  },
+  "llm_judge_agreement_accepted": 0.389,
+  "llm_judge_agreement_accepted_by_level": {
+   "easy": "7/7",
+   "medium": "0/6",
+   "hard": "0/5"
+  },
+  "accepted_with_difficulty_confirmed": "15/18",
+  "accepted_with_difficulty_confirmed_by_level": {
+   "easy": "6/7",
+   "medium": "5/6",
+   "hard": "4/5"
+  },
+  "accepted_by_level": {
+   "easy": "7/8",
+   "medium": "6/8",
+   "hard": "5/8"
+  },
+  "mean_seconds_per_question": 16.5
+ },
+ "explanations": {
+  "explanations": 12,
+  "status": {
+   "accepted": 5,
+   "fallback": 3,
+   "grounded_only": 4
+  },
+  "with_at_least_one_citation": "12/12",
+  "citation_validity_mean": 1.0,
+  "mean_sentence_citation_coverage": 0.82,
+  "unsupported_sentences_total": 0,
+  "generated_sentences_removed_as_unsupported": "24 of 90",
+  "format_ok": "5/12",
+  "mean_words_by_level": {
+   "easy": 90.2,
+   "medium": 118.8,
+   "hard": 155.0
+  },
+  "mean_seconds": 20.4
+ },
+ "feedback": {
+  "feedback_messages": 36,
+  "llm_text_used": 33,
+  "llm_text_replaced_by_template": 3,
+  "final_feedback_contradicting_grade": 0
+ },
+ "difficulty_judge_check": {
+  "author_labelled_questions": 12,
+  "judge_accuracy": 0.333,
+  "wording_check_accuracy": 1.0,
+  "by_level": {
+   "easy": "4/4",
+   "medium": "0/4",
+   "hard": "0/4"
+  }
+ },
+ "config": {
+  "GEN_MODEL": "Qwen/Qwen2.5-1.5B-Instruct",
+  "COMPARE_MODEL": "Qwen/Qwen2.5-3B-Instruct",
+  "TEMPERATURE": 0.3,
+  "SEED": 42,
+  "CONTEXT_K": 5,
+  "MIN_CHUNK_WORDS": 10,
+  "MAX_RETRIES": 4,
+  "MIN_GROUNDING": 0.5,
+  "EXPLANATION_MAX_WORDS": {
+   "easy": 100,
+   "medium": 150,
+   "hard": 200
+  },
+  "EXPLANATION_RETRIES": 2,
+  "MIN_CITATION_SUPPORT": 0.3
+ }
+}

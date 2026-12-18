@@ -1,0 +1,35 @@
+{
+  "model_type": "tfidf_logreg",
+  "labels": [
+    "Introduction to NLP",
+    "NLP pipeline",
+    "Text classification",
+    "Text representation"
+  ],
+  "base_chunk_variant": "180_40",
+  "drop_title": false,
+  "confidence_threshold": 0.6,
+  "cv_folds": 5,
+  "random_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "distilbert_folds": 5,
+  "distilbert_seed": 42,
+  "split_group_by": [
+    "source",
+    "page"
+  ],
+  "selection_metric": "mean_macro_f1",
+  "cv_summary": {
+    "model": "tfidf_logreg",
+    "folds": 25,
+    "accuracy_mean": 0.9044503546099292,
+    "accuracy_std": 0.04142944328133973,
+    "macro_f1_mean": 0.903200542847208,
+    "macro_f1_std": 0.04150731419842762
+  }
+}

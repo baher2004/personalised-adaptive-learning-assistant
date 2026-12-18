@@ -1,0 +1,13 @@
+id,level,question,options,judged,match,wording_level
+1,easy,What is tokenization?,Splitting text into smaller units such as words | Translating text into another language | Counting the documents in a corpus | Removing all punctuation and numbers,easy,True,easy
+2,easy,Which of these is usually treated as a stop word?,the | classification | embedding | tokenizer,easy,True,easy
+3,easy,What does the abbreviation TF-IDF stand for?,Term Frequency - Inverse Document Frequency | Text Feature - Indexed Data Format | Token Filter - Inverse Dictionary Function | Term Format - Internal Document File,easy,True,easy
+4,easy,What is a corpus in NLP?,A large collection of texts | A single sentence | A type of neural network | A list of stop words,easy,True,easy
+5,medium,"After lowercasing and tokenizing the sentence 'NLP is FUN!' by words (punctuation removed), which tokens do you get?","['nlp', 'is', 'fun'] | ['NLP', 'is', 'FUN!'] | ['nlp is fun'] | ['n', 'l', 'p']",easy,False,medium
+6,medium,"With the vocabulary [cat, dog, sat], what is the bag-of-words count vector of the sentence 'the cat sat'?","[1, 0, 1] | [0, 1, 1] | [1, 1, 1] | [1, 0, 0]",easy,False,medium
+7,medium,A spam filter sees the emails 'WIN money' and 'win money'. Which preprocessing step makes 'WIN' and 'win' the same token?,Lowercasing | Stemming | Removing stop words | Sentence segmentation,easy,False,medium
+8,medium,Which word would a stemmer most likely produce from the word 'running'?,run | running | ran | runner,easy,False,medium
+9,hard,Why does TF-IDF usually describe a document better than raw word counts?,It lowers the weight of words that appear in almost every document | It keeps the order of the words | It translates words into embeddings | It removes all rare words,easy,False,hard
+10,hard,What is the main limitation of bag-of-words compared with word embeddings?,It does not capture that similar words have similar meanings | It cannot count words | It needs labelled data to build | It only works for English,easy,False,hard
+11,hard,"When is lemmatization preferred over stemming, even though it is slower?",When the reduced word must be a real dictionary word with the right meaning | When speed matters more than accuracy | When the text has no verbs | When the vocabulary is very small,easy,False,hard
+12,hard,Why can a hand-written rule-based classifier fail on new tweets where a trained classifier still works?,Its fixed rules do not cover new wording that the model learned to generalise from data | Rules cannot be written in Python | Trained classifiers do not need any data | Tweets are too short to tokenize,easy,False,hard

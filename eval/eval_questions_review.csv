@@ -1,0 +1,151 @@
+﻿"question_id","question","split","verified","notes","gold_source","gold_page","page_title","weak_topic","final_topic","page_text"
+"Q001","What is It uses lists of words and phrases (dictionaries) that, and what does it mean in NLP?","tuning","True","Auto-generated seed; review for accuracy before trusting","2 Introduction to NLP (Part 2) - new - updated.pdf","6","Heuristics-Based NLP",,,"Heuristics-Based NLP
+Ex1. Lexicon-based sentiment analysis:
+• Detect the sentiment of a piece of text. It uses lists of words and phrases (dictionaries) that are linked to different emotions to label the words (e.g. positive, negative, or neutral)
+• Through counting the positive and negative words, it deduces the sentiment of the text. https://www.knime.com/blog/lexicon-based-sentiment-analysis"
+"Q002","What are heuristics-based approaches in NLP, and when are they preferred over data-driven methods?","tuning","True","Manually paraphrased (was slide-title fallback)","2 Introduction to NLP (Part 2) - new - updated.pdf","25","Heuristics-Based NLP",,,"Heuristics-Based NLP
+Ex4. Context-free grammar (CFG): Set of rules which expresses the ways that language symbols grouped and ordered together.
+• CFG symbols can be: A. Terminal: symbols that correspond to words in language. B. Non-terminal: express abstraction over these terminals
+• CFG is a 4 tuple where G = (V, T, P, S)
+• V is finite set of variables (non-terminals symbols)
+• T is finite set of terminal symbols (defined by CFG)
+• P is finite non-empty set of production rules, has a form of A→α, where A is a variable and α Є (V U T)*
+• S is the start symbol https://www.gatevidyalay.com/context-free-grammar-cfg/"
+"Q003","Describe the main steps of Introduction to Approaches to NLP.","test","True","Auto-generated seed; review for accuracy before trusting","1 Introduction to NLP (Part 1) - new.pdf","24","Introduction to Approaches to NLP",,,"Introduction to Approaches to NLP
+• AI: build systems that can perform tasks that require human intelligence.
+• ML deals with development of algorithms that can learn to perform tasks automatically based on the given data
+• DL is a branch of machine learning that is based on artificial neural with three or more layers. It relies on large # of examples without requiring handcrafted rules"
+"Q004","How does a bag-of-words model represent documents as vectors?","tuning","True","Manually paraphrased (was slide-title fallback)","4 Text Representation.pdf","7","Bag of Words",,,"• Represent the text under consideration as a bag (collection) of words while ignoring the order and context.
+• BoW maps words to unique integer IDs between 1 and |V|.
+• Each document in the corpus is then converted into a vector of |V| dimensions where ith of the vector is simply the # of times word w occurs in the document
+Bag of Words
+https://vitalflux.com/text-classification-bag-of-words-model-python-sklearn/ Vocabulary list"
+"Q005","What is TF-IDF, and how does it combine term frequency with inverse document frequency?","tuning","True","Manually paraphrased (was slide-title fallback)","4 Text Representation.pdf","11","• Term Frequency–inverse document frequency: aims to quantify",,,"• Term Frequency–inverse document frequency: aims to quantify
+importance of a given word relative to other words in the document and in the corpus.
+• It’s a commonly used representation scheme for information-retrieval systems, for extracting relevant documents for a given text query.
+• If a word w appears many times in a document di but does not occur much in the rest of the documents dj in the corpus, then the word w must be of great importance to the document di. TF-IDF"
+"Q006","How does a bag-of-N-grams representation capture word order compared to plain bag-of-words?","test","True","Manually paraphrased (was slide-title fallback)","4 Text Representation.pdf","9","Bag of N-Grams",,,"• The bag-of-n-grams (BoN) approach tries to capture some context. It does so by breaking text into chunks of n contiguous words (or tokens).
+• Each chunk is called an n-gram.
+Bag of N-Grams
+Source: http://recognize-speech.com/language-model/n-gram-model/comparison"
+"Q007","Describe the main steps of One Pipeline, Many Classifiers.","tuning","True","Auto-generated seed; review for accuracy before trusting","5 Text Classification (Part 1) - updated2.pdf","27","One Pipeline, Many Classifiers",,,"One Pipeline, Many Classifiers
+Case Study: “Economic News Article Tone and Relevance” dataset
+3. Classification phase: Logistic Regression:
+Let’s take 5,000-dimensional feature vector from the last step from sklearn.linear_model import LogisticRegression logreg = LogisticRegression(class_weight=""balanced"") # tells the classifier to boost the weights for classes in inverse proportion to the number # of samples for that class.
+logreg.fit(X_train_dtm, y_train) y_pred_class = logreg.predict(X_test_dtm) print(""Accuracy: "", metrics.accuracy_score(y_test, y_pred_class))"
+"Q008","Give an example of how Pipeline for building text classification systems is applied.","tuning","True","Auto-generated seed; review for accuracy before trusting","5 Text Classification (Part 1) - updated2.pdf","7","Pipeline for building text classification systems",,,"Pipeline for building text classification systems
+Applications:
+Customer support:
+• Customers often use social media to express their opinions about and experiences of products or services.
+• Text classification is often used to identify the tweets that brands must respond
+• Separate fake news from real news."
+"Q009","What are the main stages involved in constructing a text classification system?","test","True","Manually paraphrased (was slide-title fallback)","5 Text Classification (Part 1) - updated2.pdf","4","Pipeline for building text classification systems",,,"Pipeline for building text classification systems
+Text classification:
+Supervised classification approach can be:
+• Single class: each document has 1 class
+• Binary classification: # of classes is two - classifying an email as spam or not-spam
+• Multiclass classification: #of classes is more than two- Classifying the sentiment of a customer review as negative, neutral, or positive
+• Multiple classes:
+• Multilabel classification where document can belong to more than one label. labels/classes attached to it. News article on a football match may belong to more than one category, such as “sports” and “football”."
+"Q010","What is Pad text sequences so that all text vectors, and what does it mean in NLP?","tuning","True","Auto-generated seed; review for accuracy before trusting","6 Text Classification (Part 2) - updated.pdf","21","Deep learning for text classification",,,"Deep learning for text classification
+Common steps are:
+1. Tokenize texts and convert them into word index vectors.
+2. Pad text sequences so that all text vectors are of same length.
+3. Map every word index to an embedding vector.
+4. Use embedding vector as the input to a NN architecture.
+5. Proceed with the specification of NN architectures and training classifiers with them"
+"Q011","What is Each, and what does it mean in NLP?","tuning","True","Auto-generated seed; review for accuracy before trusting","6 Text Classification (Part 2) - updated.pdf","22","Deep learning for text classification",,,"Deep learning for text classification
+Difference: Embedding, vectorize and tokenize, countvectorizer Embedding: process of mapping data, such as tokens, into a vector space that has meaning for a ML or NN models.
+Tokenization: process of dividing original text into individual pieces called tokens. Each is assigned a unique id to represent it as a number.
+Vectorization: unique ids are then assigned to randomly initialized ndimensional vectors.
+CountVectorizer: is a type of vectorization where n-d vector is based on BoW https://medium.com/@saschametzger/what-are-tokens-vectors-and-embeddings-how-do-you-create-them-e2a3e698e037"
+"Q012","Give an example of how Deep learning for text classification is applied.","test","True","Auto-generated seed; review for accuracy before trusting","6 Text Classification (Part 2) - updated.pdf","29","Deep learning for text classification",,,"Deep learning for text classification
+• Plan A: Use embedding matrix as input (embedding layer), no training is required from DL model … continue in this example or
+• Plan B: insert embedding matrix as input and DL model is required to train this embedding layer (training is required for this embedding layer)"
+"Q013","Describe the main steps of Machine Learning for NLP.","tuning","True","Auto-generated seed; review for accuracy before trusting","2 Introduction to NLP (Part 2) - new - updated.pdf","30","Machine Learning for NLP",,,"Machine Learning for NLP
+• Supervised ML as classification and regression methods are heavily used for various NLP tasks.
+• Classification task: to classify news articles into a set of news topics like sports or politics.
+• Regression task: give a numeric prediction, can be used to estimate the price of a stock based on processing the social media discussion about that stock.
+• Unsupervised as clustering task: used to club together text documents."
+"Q014","Describe the main steps of Machine Learning for NLP.","tuning","True","Auto-generated seed; review for accuracy before trusting","2 Introduction to NLP (Part 2) - new - updated.pdf","31","Machine Learning for NLP",,,"Machine Learning for NLP
+• ML usually consists of 3 steps:
+• Extracting features from text, using the feature representation
+• Learn a model
+• Evaluating and improving the model.
+• Commonly used supervised ML methods in NLP for feature representation are:
+• Naïve Bayes
+• Logistic Regression
+• Support Vector Machine
+• Hidden Markov model"
+"Q015","Give an example of how Long short term memory is applied.","test","True","Auto-generated seed; review for accuracy before trusting","2 Introduction to NLP (Part 2) - new - updated.pdf","43","Long short term memory",,,"Long short term memory
+• LSTMs solves this problem by letting go of the irrelevant context and only remembering the part of the context that is needed to solve the task at hand. This relieves the load of remembering very long context in one vector representation.
+• LSTMs have replaced RNNs in most applications.
+• Gated recurrent units (GRUs) are another variant of RNNs that are used mostly in language generation
+• RNNs suffer from problem of forgetful memory, they cannot remember longer contexts."
+"Q016","What are the main advantages or limitations of Feature Engineering (feature extraction)?","tuning","True","Auto-generated seed; review for accuracy before trusting","3 NLP Pipeline.pdf","32","Feature Engineering (feature extraction)",,,"Feature Engineering (feature extraction)
+1. Classical Machine Learning
+• Feature engineering captures the characteristics of the text into a numeric vector that is a format applicable for ML model.
+• These transformation functions are usually handcrafted in the classical ML pipeline, aligning to the task at hand.
+• One of the advantages of handcrafted features is that the model remains interpretable"
+"Q017","What is feature engineering, and why is it important in classical NLP pipelines?","tuning","True","Manually paraphrased (was slide-title fallback)","3 NLP Pipeline.pdf","33","Feature Engineering (feature extraction)",,,"2. Deep Learning
+• The raw data is directly fed to a model. The model is capable of “learning” features from the data.
+• They generally give improved performance.
+• Since all these features are learned via model parameters, the model loses interpretability. It’s hard to explain a model’s prediction.
+Feature Engineering (feature extraction)"
+"Q018","Describe the main steps of Major High-level Cloud APIs are.","test","True","Auto-generated seed; review for accuracy before trusting","3 NLP Pipeline.pdf","40","Major High-level Cloud APIs are:",,,"Major High-level Cloud APIs are:
+• Amazon Comprehend
+• Amazon Translate
+• IBM Watson Natural Language Understanding
+• IBM Watson Translator
+• Microsoft Azure (Text analytics API)
+• Microsoft Azure Translator Text API
+• Microsoft Azure (Linguistic Analysis API) - beta
+• Google Cloud Natural Language
+• Google Translate API Source: https://activewizards.com/blog/comparison-of-the-most-useful-text-processing-apis/ Modeling"
+"Q019","Describe the main steps of Introduction to Natural Language Processing.","tuning","True","Auto-generated seed; review for accuracy before trusting","1 Introduction to NLP (Part 1) - new.pdf","12","Introduction to Natural Language Processing",,,"Introduction to Natural Language Processing
+Core applications:
+• Email platforms, as Gmail, Outlook, use NLP as spam classification, priority inbox, auto-complete
+• Voice-based assistants, such as Apple Siri, Google Assistant, Microsoft Cortana, and Amazon Alexa rely on a range of NLP techniques to interact with the user, understand user commands, and respond accordingly."
+"Q020","What aspects of human language make natural language processing a challenging task?","tuning","True","Manually paraphrased (was slide-title fallback)","1 Introduction to NLP (Part 1) - new.pdf","22","Why NLP is Challenging task?",,,"Why NLP is Challenging task?
+• Ambiguity: uncertainty of meaning.
+• Common knowledge: set of all facts that most humans are aware, e.g. consider two sentences: “man bit dog” X and “dog bit man” √
+• Creativity: Various styles and variations are used, e.g. poems
+• Diversity across languages: there is no direct mapping between the vocabularies of any two languages. This makes porting an NLP solution from one language to another hard."
+"Q021","How is human language defined in linguistics, and what are its main components?","test","True","Manually paraphrased (was slide-title fallback)","1 Introduction to NLP (Part 1) - new.pdf","19","What is Language?",,,"What is Language?
+• Phonemes: smallest units of sound in a language / sound in a specified language that distinguish one word from another •Morphemes: unit of a language that cannot be further divided
+• Lexemes: structural variations of morphemes related to one another by meaning. E.g., “run” and “running” belong to the same lexeme form."
+"Q022","Give an example of how Text Extraction and Cleanup is applied.","tuning","True","Auto-generated seed; review for accuracy before trusting","3 NLP Pipeline.pdf","12","Text Extraction and Cleanup",,,"Spelling Correction
+• Fast typing and fat-finger typing: incoming text data often has spelling errors.
+• Microsoft released a REST API that can be used in Python for potential spell checking:
+Text Extraction and Cleanup"
+"Q023","How does Text Pre-Processing differ from the alternatives discussed?","tuning","True","Auto-generated seed; review for accuracy before trusting","3 NLP Pipeline.pdf","18","Text Pre-Processing",,,"Text Pre-Processing
+Frequent Steps
+• Stop words: frequently used words in English, such as a, an, the, of, in, etc., are not particularly useful for this task.
+• Upper or lowercase may not make a difference for the problem. So, all text is lowercased (or uppercased).
+• Removing punctuation and/or numbers is also a common step for many NLP problems, such as text classification, information retrieval, and social media analytics."
+"Q024","Give an example of how Text Extraction and Cleanup is applied.","test","True","Auto-generated seed; review for accuracy before trusting","3 NLP Pipeline.pdf","10","Text Extraction and Cleanup",,,"Text Extraction and Cleanup
+HTML Parsing and Cleanup
+• Beautiful Soup: is Python package for parsing HTML and XML docs. It creates a parse tree for parsed pages that can be used to extract data from HTML, which is useful for web scraping. Example https://stackoverflow.com/questions/415511/how-do-i-get-the-current-time-in-python"
+"Q025","How does the word2vec model learn distributed word representations from text?","tuning","True","Manually paraphrased (was slide-title fallback)","4 Text Representation.pdf","41","Word Embeddings word2vec",,,"Pre-trained word embeddings -Training word embedding from scratch: is hard (need to consider several data sources, e.g. Wikipedia, books, ..) & time consuming -Get text embedding: it is dictionary that has large volume of key-value pairs where
+• Keys: are the words itself
+• Values: are their corresponding word vectors. -Most popular pre-trained embeddings are
+• Word2vec by Google
+• GloVe by Stanford
+• fasttext embeddings by Facebook
+Word Embeddings word2vec
+They have various dimensions like d = 25, 50, 100, 200, 300, 600"
+"Q026","How do the word2vec, GloVe, and fastText embedding methods compare?","tuning","True","Manually paraphrased (was slide-title fallback)","6 Text Classification (Part 2) - updated.pdf","7","Word2vec – GloVe -",,,"Word2vec – GloVe - fastText Here dataset is provided directly to the model without the need to apply embedding. Training times takes only few seconds, and we get close to 98% precision and recall. FastText is a good use to set up a strong working baseline."
+"Q027","What is a distributed representation of words, and why is it useful in NLP?","test","True","Manually paraphrased (was slide-title fallback)","4 Text Representation.pdf","19","Distributed Representations",,,"• Distributional Similarity: a word can be understood from the context in which the word appears
+• Distributional hypothesis: hypothesizes that words that occur in similar contexts have similar meanings. if two words often occur in similar context, then their corresponding representation vectors must also be close to each other.
+• Distributional Representation: representation that are obtained based on distribution of words from context e.g. BoW & TF-IDF
+Distributed Representations"
+"Q028","Describe the main steps of Introduction to Natural Language Processing.","tuning","True","Auto-added to reach 30; subtopic=NLP introduction, tasks and challenges","1 Introduction to NLP (Part 1) - new.pdf","11","Introduction to Natural Language Processing",,,"Introduction to Natural Language Processing
+• Natural language processing (NLP) is an area of computer science that deals with methods to analyze, model, and understand human language.
+• Every intelligent application involving human language has some NLP behind it."
+"Q029","What are heuristics-based NLP approaches, and when do they help plug gaps in ML/DL systems?","tuning","True","Auto-added to reach 30; subtopic=Approaches and heuristics for NLP","2 Introduction to NLP (Part 2) - new - updated.pdf","5","Heuristics-Based NLP",,,"Heuristics-Based NLP
+• Formulate rules that could be incorporated into a program.
+• Rules and heuristics: acts as input as features for ML–based NLP systems. Or they are used to plug the gaps in the system.
+• Any NLP system-based on ML / DL has mistakes. Some can be too expensive. E.g. a healthcare system that looks into all the medical records of a patient and wrongly decides to not advise a critical test. This mistake could even cost a life. Rules and heuristics are a great way to plug such gaps in production systems."
+"Q030","Give an example of how NLP Applications is applied in practice.","test","True","Auto-added to reach 30; subtopic=Machine and deep learning for NLP","2 Introduction to NLP (Part 2) - new - updated.pdf","33","NLP Applications",,,"NLP Applications
+• Naïve Bayes: predict the tag of a text. They calculate the probability of each tag for a given text and then output the tag with the highest one. E.g. P(overall liked the movie| positive) = P(overall | positive) * P(liked | positive) * P(the | positive) * P(movie | positive)
+• Logistic Regression: used for text classification, it attempts to directly compute P(class | document) as it will learn to assign high weight to document features that directly improve its ability to discriminate between possible classes. Run these demos: Naïve Bayes tutorial https://www.geeksforgeeks.org/applying-multinomial-naive-bayes-to-nlp-problems/ Logistic Regression tutorial https://kavita-ganesan.com/news-classifier-with-logistic-regression-in-python/"

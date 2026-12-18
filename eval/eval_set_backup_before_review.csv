@@ -1,0 +1,31 @@
+﻿question_id,question,gold_pages,split,verified,notes
+Q001,"What is It uses lists of words and phrases (dictionaries) that, and what does it mean in NLP?","[[""2 Introduction to NLP (Part 2) - new - updated.pdf"", 6]]",tuning,True,Auto-generated seed; review for accuracy before trusting
+Q002,"What are heuristics-based approaches in NLP, and when are they preferred over data-driven methods?","[[""2 Introduction to NLP (Part 2) - new - updated.pdf"", 25]]",tuning,True,Manually paraphrased (was slide-title fallback)
+Q003,Describe the main steps of Introduction to Approaches to NLP.,"[[""1 Introduction to NLP (Part 1) - new.pdf"", 24]]",test,True,Auto-generated seed; review for accuracy before trusting
+Q004,How does a bag-of-words model represent documents as vectors?,"[[""4 Text Representation.pdf"", 7]]",tuning,True,Manually paraphrased (was slide-title fallback)
+Q005,"What is TF-IDF, and how does it combine term frequency with inverse document frequency?","[[""4 Text Representation.pdf"", 11]]",tuning,True,Manually paraphrased (was slide-title fallback)
+Q006,How does a bag-of-N-grams representation capture word order compared to plain bag-of-words?,"[[""4 Text Representation.pdf"", 9]]",test,True,Manually paraphrased (was slide-title fallback)
+Q007,"Describe the main steps of One Pipeline, Many Classifiers.","[[""5 Text Classification (Part 1) - updated2.pdf"", 27]]",tuning,True,Auto-generated seed; review for accuracy before trusting
+Q008,Give an example of how Pipeline for building text classification systems is applied.,"[[""5 Text Classification (Part 1) - updated2.pdf"", 7]]",tuning,True,Auto-generated seed; review for accuracy before trusting
+Q009,What are the main stages involved in constructing a text classification system?,"[[""5 Text Classification (Part 1) - updated2.pdf"", 4]]",test,True,Manually paraphrased (was slide-title fallback)
+Q010,"What is Pad text sequences so that all text vectors, and what does it mean in NLP?","[[""6 Text Classification (Part 2) - updated.pdf"", 21]]",tuning,True,Auto-generated seed; review for accuracy before trusting
+Q011,"What is Each, and what does it mean in NLP?","[[""6 Text Classification (Part 2) - updated.pdf"", 22]]",tuning,True,Auto-generated seed; review for accuracy before trusting
+Q012,Give an example of how Deep learning for text classification is applied.,"[[""6 Text Classification (Part 2) - updated.pdf"", 29]]",test,True,Auto-generated seed; review for accuracy before trusting
+Q013,Describe the main steps of Machine Learning for NLP.,"[[""2 Introduction to NLP (Part 2) - new - updated.pdf"", 30]]",tuning,True,Auto-generated seed; review for accuracy before trusting
+Q014,Describe the main steps of Machine Learning for NLP.,"[[""2 Introduction to NLP (Part 2) - new - updated.pdf"", 31]]",tuning,True,Auto-generated seed; review for accuracy before trusting
+Q015,Give an example of how Long short term memory is applied.,"[[""2 Introduction to NLP (Part 2) - new - updated.pdf"", 43]]",test,True,Auto-generated seed; review for accuracy before trusting
+Q016,What are the main advantages or limitations of Feature Engineering (feature extraction)?,"[[""3 NLP Pipeline.pdf"", 32]]",tuning,True,Auto-generated seed; review for accuracy before trusting
+Q017,"What is feature engineering, and why is it important in classical NLP pipelines?","[[""3 NLP Pipeline.pdf"", 33]]",tuning,True,Manually paraphrased (was slide-title fallback)
+Q018,Describe the main steps of Major High-level Cloud APIs are.,"[[""3 NLP Pipeline.pdf"", 40]]",test,True,Auto-generated seed; review for accuracy before trusting
+Q019,Describe the main steps of Introduction to Natural Language Processing.,"[[""1 Introduction to NLP (Part 1) - new.pdf"", 12]]",tuning,True,Auto-generated seed; review for accuracy before trusting
+Q020,What aspects of human language make natural language processing a challenging task?,"[[""1 Introduction to NLP (Part 1) - new.pdf"", 22]]",tuning,True,Manually paraphrased (was slide-title fallback)
+Q021,"How is human language defined in linguistics, and what are its main components?","[[""1 Introduction to NLP (Part 1) - new.pdf"", 19]]",test,True,Manually paraphrased (was slide-title fallback)
+Q022,Give an example of how Text Extraction and Cleanup is applied.,"[[""3 NLP Pipeline.pdf"", 12]]",tuning,True,Auto-generated seed; review for accuracy before trusting
+Q023,How does Text Pre-Processing differ from the alternatives discussed?,"[[""3 NLP Pipeline.pdf"", 18]]",tuning,True,Auto-generated seed; review for accuracy before trusting
+Q024,Give an example of how Text Extraction and Cleanup is applied.,"[[""3 NLP Pipeline.pdf"", 10]]",test,True,Auto-generated seed; review for accuracy before trusting
+Q025,How does the word2vec model learn distributed word representations from text?,"[[""4 Text Representation.pdf"", 41]]",tuning,True,Manually paraphrased (was slide-title fallback)
+Q026,"How do the word2vec, GloVe, and fastText embedding methods compare?","[[""6 Text Classification (Part 2) - updated.pdf"", 7]]",tuning,True,Manually paraphrased (was slide-title fallback)
+Q027,"What is a distributed representation of words, and why is it useful in NLP?","[[""4 Text Representation.pdf"", 19]]",test,True,Manually paraphrased (was slide-title fallback)
+Q028,Describe the main steps of Introduction to Natural Language Processing.,"[[""1 Introduction to NLP (Part 1) - new.pdf"", 11]]",tuning,True,"Auto-added to reach 30; subtopic=NLP introduction, tasks and challenges"
+Q029,"What are heuristics-based NLP approaches, and when do they help plug gaps in ML/DL systems?","[[""2 Introduction to NLP (Part 2) - new - updated.pdf"", 5]]",tuning,True,Auto-added to reach 30; subtopic=Approaches and heuristics for NLP
+Q030,Give an example of how NLP Applications is applied in practice.,"[[""2 Introduction to NLP (Part 2) - new - updated.pdf"", 33]]",test,True,Auto-added to reach 30; subtopic=Machine and deep learning for NLP

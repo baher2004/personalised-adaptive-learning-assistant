@@ -1,0 +1,5 @@
+policy,learner,turns,accuracy,teaching_actions,focused_reexplain,retrieve_more,easier_questions,harder_questions,topic_switches,topics_reached,difficulties
+agent,struggling,6,0.5,3,2,0,0,2,1,2,E E H H E E
+agent,strong,6,1.0,1,0,0,0,0,1,2,E H H E H H
+core loop (baseline),struggling,6,0.5,2,2,0,0,0,1,2,E E M M E E
+core loop (baseline),strong,6,1.0,0,0,0,0,0,1,2,E H H E H H

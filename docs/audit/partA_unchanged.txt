@@ -1,0 +1,8 @@
+Part A unchanged check — 2026-12-17 22:50
+Reference: Role A submission bundle. Each Role A file compared byte by byte (cmp) with the project copy.
+DIFFERS  README.md
+Compared: 64 files, different or missing: 1
+README.md: the project's top README is the team README; Role A's README is preserved byte-identical in docs/ROLE_A_README.md
+
+Re-check 2026-12-18 (before the final V2 run): compared 64, different or missing 1 (README.md only, as above). V1 backup folder, NLP_Project6_Main_v1.zip and eval/baseline_v1 present.
+Re-check 2026-12-18 02:00 (after the final V2 run and doc updates): compared 64, different or missing 1 (README.md only). Tests: 73 passed.

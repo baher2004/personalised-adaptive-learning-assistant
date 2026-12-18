@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+.env
+# original lecture PDFs are never committed (copyright)
+data/raw/
+# videos are not committed, except the final demo video (demo/DEMO_VIDEO.mp4, about 21 MB)
+*.mp4
+*.mov
+!demo/DEMO_VIDEO.mp4
+learner_state/
+.pytest_cache/
+*.zip
+.claude/

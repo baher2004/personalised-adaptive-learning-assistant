@@ -1,0 +1,13 @@
+topic,level,words,words_per_sentence,cited_chunks,valid_citations,citation_validity
+Introduction to NLP,easy,124,20.7,5,5,1.0
+Introduction to NLP,medium,141,20.1,5,5,1.0
+Introduction to NLP,hard,144,18.0,5,5,1.0
+NLP pipeline,easy,250,15.6,5,5,1.0
+NLP pipeline,medium,263,16.4,5,5,1.0
+NLP pipeline,hard,193,24.1,5,5,1.0
+Text representation,easy,247,16.5,0,0,
+Text representation,medium,188,15.7,5,5,1.0
+Text representation,hard,322,16.9,5,5,1.0
+Text classification,easy,154,22.0,5,5,1.0
+Text classification,medium,202,22.4,5,5,1.0
+Text classification,hard,201,20.1,5,5,1.0

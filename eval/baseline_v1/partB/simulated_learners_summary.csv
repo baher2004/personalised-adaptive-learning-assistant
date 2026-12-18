@@ -1,0 +1,5 @@
+learner,accuracy,easy,medium,hard,reexplanations,topics_visited
+always_correct,1.0,4,0,26,0,4
+always_wrong,0.0,30,0,0,29,1
+improving,0.6666666666666666,9,12,9,5,4
+seventy_percent,0.8,4,10,16,0,4

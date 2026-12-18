@@ -1,0 +1,46 @@
+{
+ "agent_steps": 14,
+ "steps_with_a_real_choice": 13,
+ "llm_valid_choices": 13,
+ "llm_valid_choice_rate": 1.0,
+ "rule_fallbacks": 0,
+ "action_counts": {
+  "ASK_QUESTION": 9,
+  "REEXPLAIN_FOCUSED": 2,
+  "ASK_HARDER": 2,
+  "ASK_EASIER": 1
+ },
+ "actions_used_with_real_model": [
+  "ASK_EASIER",
+  "ASK_HARDER",
+  "ASK_QUESTION",
+  "REEXPLAIN_FOCUSED"
+ ],
+ "actions_tested_only_by_unit_tests": [
+  "EXPLAIN",
+  "FINISH",
+  "NEXT_TOPIC",
+  "RETRIEVE_MORE_AND_EXPLAIN"
+ ],
+ "llm_reasons_replaced_for_contradicting_state": 1,
+ "question_level_jumps_easy_to_hard": 0,
+ "mean_seconds_per_turn": 37.4,
+ "answer_sequences": {
+  "struggling": [
+   "W",
+   "R",
+   "R",
+   "R",
+   "W",
+   "W"
+  ],
+  "strong": [
+   "R",
+   "R",
+   "R",
+   "R",
+   "R",
+   "R"
+  ]
+ }
+}

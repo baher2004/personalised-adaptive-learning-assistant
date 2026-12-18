@@ -1,0 +1,32 @@
+# Whole project (Parts A, B, C). Python 3.11 (3.10+ required).
+# The LLM (Qwen2.5-Instruct) is downloaded by transformers on first use. It needs a GPU: run it in Google Colab.
+# In Colab use requirements-colab.txt instead (the notebook's first cell does this).
+# Part A
+PyMuPDF>=1.24
+pdfplumber>=0.11
+numpy>=1.26
+pandas>=2.1
+scikit-learn==1.9.0        # same version that saved the topic classifier and TF-IDF pickles
+joblib>=1.3
+rank-bm25==0.2.2
+nltk>=3.8
+seaborn>=0.13
+tqdm>=4.66
+faiss-cpu>=1.8
+sentence-transformers>=3.0
+torch>=2.3
+transformers>=4.56
+accelerate>=0.30
+datasets>=2.18
+evaluate>=0.4
+# Parts B and C
+pydantic>=2.6
+streamlit>=1.40
+matplotlib>=3.8
+tabulate>=0.9
+pytest>=8.0
+# notebook
+jupyter>=1.0
+ipykernel>=6.29
+nbformat>=5.9
+nbconvert>=7.16

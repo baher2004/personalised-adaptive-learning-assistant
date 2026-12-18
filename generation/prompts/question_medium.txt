@@ -1,0 +1,4 @@
+MEDIUM = apply. In the question, describe a short practical situation (a task, a system or a piece of text)
+and ask which idea, step or method from the context applies to it, or what that method would do in the situation.
+Question forms: "A system must ... . Which technique from the lecture fits best?", "In this situation ..., what does ... do?"
+The situation goes in the QUESTION. The options are methods, steps or ideas named in the context.

@@ -1,0 +1,13 @@
+learner,turn,actions,chosen_by,topic,difficulty,correct,mastery_after,seconds
+struggling,1,['ASK_QUESTION'],['llm'],Introduction to NLP,easy,False,0.0,9.4
+struggling,2,"['REEXPLAIN_FOCUSED', 'ASK_QUESTION']","['llm', 'rule']",Introduction to NLP,easy,True,0.5,20.1
+struggling,3,['ASK_HARDER'],['llm'],Introduction to NLP,medium,True,0.67,76.1
+struggling,4,['ASK_QUESTION'],['llm'],Introduction to NLP,medium,True,0.75,21.6
+struggling,5,['ASK_HARDER'],['llm'],Introduction to NLP,hard,False,0.6,32.8
+struggling,6,"['REEXPLAIN_FOCUSED', 'ASK_EASIER']","['llm', 'llm']",Introduction to NLP,easy,False,0.6,28.9
+strong,1,['ASK_QUESTION'],['llm'],Introduction to NLP,easy,True,1.0,12.6
+strong,2,['ASK_QUESTION'],['llm'],Introduction to NLP,easy,True,1.0,24.7
+strong,3,['ASK_QUESTION'],['llm'],Introduction to NLP,medium,True,1.0,25.3
+strong,4,['ASK_QUESTION'],['llm'],Introduction to NLP,medium,True,1.0,58.5
+strong,5,['ASK_QUESTION'],['llm'],Introduction to NLP,hard,True,1.0,55.0
+strong,6,['ASK_QUESTION'],['llm'],Introduction to NLP,hard,True,1.0,83.2

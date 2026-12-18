@@ -1,0 +1,3 @@
+HARD = analyse. Ask the student to compare two methods or ideas from the context, or to reason about an advantage,
+a limitation or a trade-off that the context describes. The student must think, not only remember one sentence.
+Question forms: "Why would ... be preferred over ... when ...?", "What is the main limitation of ... compared with ...?"
