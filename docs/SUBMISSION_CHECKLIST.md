@@ -9,7 +9,7 @@ Checked on 18 Dec 2026 against this folder.
 
 | # | Requirement | Status | Where / evidence |
 |---|---|---|---|
-| 1 | Team of 3 students | ✅ | Part A: Morad Ahmed (231010357) · Part B: Baher Ghonaim (231011935) · Part C and Agentic AI: Hamza Elsheikh (231001038). In the `README.md` table, the notebook's first Markdown cell (text only, not re-run) and `docs/FINAL_REPORT.md` |
+| 1 | Team of 3 students | ✅ | Part A: Morad Ahmed (231010357) · Part B: Baher Ghoneim (231011935) · Part C and Agentic AI: Hamza Elsheikh (231001038). In the `README.md` table, the notebook's first Markdown cell (text only, not re-run) and `docs/FINAL_REPORT.md` |
 | 2 | At least one advanced NLP technique | ✅ | RAG with BM25 and dense embeddings (MiniLM, BGE + FAISS), a Transformer LLM (Qwen2.5-1.5B) with validated generation, sentence-level attribution, LLM agent |
 | 3 | Preprocessing and text representation | ✅ | `retrieval/preprocess.py`, `retrieval/chunking.py`, `retrieval/indexing.py`; data in `data/processed/`, `data/index/` |
 | 4 | Proper evaluation metrics | ✅ | `eval/README.md` lists every metric file: accuracy@k / MRR, classifier F1, acceptance, JSON validity, grounding, citations, contradiction rate, level jumps, e2e, agent valid-choice rate |
