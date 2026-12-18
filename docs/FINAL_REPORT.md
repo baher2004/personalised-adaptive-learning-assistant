@@ -27,7 +27,7 @@ A **tutor agent** (bonus) can also choose the next teaching action itself, but o
 | Part | Owner (registration no.) | Content |
 |---|---|---|
 | A | Morad Ahmed (231010357) | Knowledge base, preprocessing, chunking, TF-IDF / BM25 / FAISS retrieval, topic classifier (**unchanged**) |
-| B | Baher Ghonaim (231011935) | LLM explanations and questions, validation, grading, feedback, learner profile, simulated learners |
+| B | Baher Ghoneim (231011935) | LLM explanations and questions, validation, grading, feedback, learner profile, simulated learners |
 | C | Hamza Elsheikh (231001038) | Tutor loop, Streamlit app, tests, master notebook, agent (bonus), submission |
 
 ## 2. What each part does
@@ -134,7 +134,7 @@ Both versions used the same 24 question requests (4 topics × 3 levels × 2), th
 | Agent: actions used with the real model | 4 of 8 | 4 of 8 |
 | Agent: reasons contradicting the state | not checked (1 seen in the walkthrough) | 1 detected and replaced |
 | End-to-end scenarios | 6/6 | 6/7 |
-| Seconds per question | 11.6 | 16.5 |
+| Seconds per question | 11.6 | 16.8 |
 
 **How to read this table fairly:**
 - **Retries changed (2 → 4)**, so total acceptance is not directly comparable. First-try acceptance is: it fell from 33 % to 17 % because V2 rejects more (38 wrong-key rejections from the blind solve, 8 wording rejections).
@@ -189,7 +189,7 @@ Every decision is in `eval/agent/decision_traces.jsonl`.
 | Actions used with the real model | ASK_QUESTION 9 · REEXPLAIN_FOCUSED 2 · ASK_HARDER 2 · ASK_EASIER 1 |
 | Actions tested **only by unit tests** | EXPLAIN, FINISH, NEXT_TOPIC, RETRIEVE_MORE_AND_EXPLAIN |
 | Reasons replaced for contradicting the state | 1 (3 more contradictions not detected, see FIX-07) |
-| Mean time per turn | 37.4 s |
+| Mean time per turn | 36.2 s |
 
 | Learner (scripted answers) | Policy | Levels per turn | Teaching actions |
 |---|---|---|---|
@@ -210,7 +210,7 @@ PASS = done and verified · PARTIAL = done, with a measured weakness · FAIL = n
 
 | # | Requirement | Status | Evidence |
 |---|---|---|---|
-| 1 | Team of exactly 3 | PASS | Morad Ahmed (231010357) (Part A), Baher Ghonaim (231011935) (Part B), Hamza Elsheikh (231001038) (Part C) |
+| 1 | Team of exactly 3 | PASS | Morad Ahmed (231010357) (Part A), Baher Ghoneim (231011935) (Part B), Hamza Elsheikh (231001038) (Part C) |
 | 2 | At least one advanced NLP technique | PASS | RAG (BM25 + evaluated dense embeddings), validated LLM generation, sentence-level attribution, agent |
 | 3 | Preprocessing and text representation | PASS | Part A: cleaning, lemmatising, 3 chunkings, TF-IDF / BM25 / 2 embedding models |
 | 4 | Proper evaluation metrics | PASS | accuracy@k, MRR, F1, acceptance, JSON validity, grounding, blind solve, citation validity and coverage, contradiction rate, jump counts, e2e, agent valid-choice rate |

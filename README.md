@@ -32,7 +32,7 @@ Natural Language Processing course · Final Project No. 6 · Lecturer: Dr. Hany 
 | Part | Student (registration no.) | Responsibility |
 |---|---|---|
 | A | Morad Ahmed (231010357) | Knowledge base, preprocessing, retrieval (TF-IDF / BM25 / FAISS), topic classifier |
-| B | Baher Ghonaim (231011935) | Explanation and question generation, validation, grading, feedback, learner profile |
+| B | Baher Ghoneim (231011935) | Explanation and question generation, validation, grading, feedback, learner profile |
 | C | Hamza Elsheikh (231001038) | Tutor loop, Streamlit app, tests, master notebook, agent (bonus), submission |
 
 ## 3. Key features
@@ -241,7 +241,7 @@ From [`eval/before_after.md`](eval/before_after.md):
 | Explanations with at least one citation | 11/12 | 12/12 |
 | Questions accepted | 20/24 | 18/24 (stricter checks) |
 | End-to-end scenarios | 6/6 | 6/7 |
-| Seconds per question | 11.6 | 16.5 |
+| Seconds per question | 11.6 | 16.8 |
 
 ## 11. Known limitations
 
